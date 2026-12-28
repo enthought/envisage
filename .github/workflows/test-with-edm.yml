@@ -33,7 +33,7 @@ jobs:
           path: ~/.cache
           key: ${{ runner.os }}-${{ matrix.runtime }}-${{ matrix.toolkit }}-${{ hashFiles('.github/workflows/test-with-edm.yml') }}
       - name: Set up EDM
-        uses: enthought/setup-edm-action@1e8e9b1d87180b38da1607d3ea52b3930ccdf25f # v4.3
+        uses: enthought/setup-edm-action@18ceeaf7101eb44a106bc732ff5fddc850daec02 # v4.4
         with:
           edm-version: ${{ env.INSTALL_EDM_VERSION }}
       - name: Create the EDM environment
